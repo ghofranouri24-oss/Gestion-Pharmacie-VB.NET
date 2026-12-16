@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{9B45847B-937D-4B5D-8CD0-5C112B28F5B2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Pharmacie.Demarrage</StartupObject>
+    <RootNamespace>Pharmacie</RootNamespace>
+    <AssemblyName>GestionPharmacie</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineDebug>true</DefineDebug>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Demarrage.vb" />
+    <Compile Include="Donnees.vb" />
+    <Compile Include="Affichage.vb" />
+    <Compile Include="FrmAccueil.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAccueil.Designer.vb">
+      <DependentUpon>FrmAccueil.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmConsultation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmConsultation.Designer.vb">
+      <DependentUpon>FrmConsultation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmGestion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmGestion.Designer.vb">
+      <DependentUpon>FrmGestion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmRecherche.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmRecherche.Designer.vb">
+      <DependentUpon>FrmRecherche.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmFacturation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmFacturation.Designer.vb">
+      <DependentUpon>FrmFacturation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FrmStatistiques.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmStatistiques.Designer.vb">
+      <DependentUpon>FrmStatistiques.vb</DependentUpon>
+    </Compile>
+    <None Include="App.config" />
+    <Content Include="Donnees\*.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

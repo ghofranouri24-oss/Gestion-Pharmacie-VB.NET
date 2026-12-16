@@ -1,0 +1,29 @@
+GESTION D'UNE PHARMACIE - VISUAL BASIC 2010
+
+LANCER SOUS WINDOWS
+1. Faites clic droit sur le ZIP, puis Extraire tout.
+2. Dans Visual Basic 2010, choisissez Fichier > Ouvrir un projet.
+3. Ouvrez Pharmacie.sln dans le dossier extrait.
+4. Appuyez sur F5. Le projet cible .NET Framework 4.0.
+   Si vous ouvrez la solution dans une version plus récente, gardez une copie de l'original avant conversion.
+
+DÉMONSTRATION RAPIDE
+- Consultation : cherchez MED001. Le stock initial est de 120 et le prix de 2,500 DT.
+- Recherche avancée : cherchez « doli » avec la classe Antalgique et la disponibilité Oui.
+- Facturation : choisissez MED001, quantité 2, Ajouter au panier, puis Valider la vente.
+  Sur les données d'origine, le ticket totalise 5,000 DT et le stock descend à 118.
+- MED004 a un stock nul. MED006 est périmé pour la période de soutenance.
+- Statistiques : choisissez Mois et une date de novembre 2026 pour retrouver les ventes d'exemple.
+
+FICHIERS ET RAPPORT
+- Les données fictives de départ sont dans Pharmacie\Donnees.
+- Avec F5, la copie de travail est normalement dans Pharmacie\bin\Debug\Donnees.
+  Le chemin exact de la copie utilisée apparaît sur l'écran d'accueil.
+- Pour recommencer avec les données d'exemple, fermez l'application puis renommez le dossier Donnees
+  de bin\Debug. Relancez la génération. Gardez le dossier renommé si vous souhaitez récupérer vos ventes.
+- Le rapport Word est inclus. Complétez les noms, prénoms et le groupe de TD sur la couverture.
+
+POUR LIRE LE CODE
+- Commencez par FrmConsultation.vb pour suivre un clic et une recherche simple.
+- Donnees.vb contient les structures, les tableaux et les procédures des fichiers.
+- Les fichiers .Designer.vb contiennent les contrôles placés sur les fenêtres.

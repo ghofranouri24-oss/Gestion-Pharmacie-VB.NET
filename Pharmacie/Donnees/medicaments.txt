@@ -1,0 +1,9 @@
+﻿Code;Nom;Classe;Forme;DCI;Laboratoire;Prix;Quantite;DateExpiration
+MED001;Doliprane 500;Antalgique;Comprimé;Paracétamol;Laboratoire A;2,500;120;30/06/2027
+MED002;Amoxil 1g;Antibiotique;Gélule;Amoxicilline;Laboratoire B;7,800;45;15/03/2027
+MED003;Ibuprofène 200;Anti-inflammatoire;Comprimé;Ibuprofène;Laboratoire C;4,200;30;31/12/2027
+MED004;Cétirizine 10;Antihistaminique;Comprimé;Cétirizine;Laboratoire A;5,600;0;30/09/2027
+MED005;Vitamine C;Vitamines;Comprimé;Acide ascorbique;Laboratoire D;3,000;60;31/12/2027
+MED006;Sirop démo;Autre;Sirop;Substance fictive;Laboratoire B;6,500;12;31/10/2026
+MED007;Antiseptique démo;Antiseptique;Gouttes;Substance fictive;Laboratoire C;4,900;18;30/06/2027
+MED008;Pommade démo;Autre;Pommade;Substance fictive;Laboratoire D;8,250;25;31/08/2027

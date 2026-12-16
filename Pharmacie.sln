@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Pharmacie", "Pharmacie\Pharmacie.vbproj", "{9B45847B-937D-4B5D-8CD0-5C112B28F5B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B45847B-937D-4B5D-8CD0-5C112B28F5B2}.Debug|x86.ActiveCfg = Debug|x86
+		{9B45847B-937D-4B5D-8CD0-5C112B28F5B2}.Debug|x86.Build.0 = Debug|x86
+		{9B45847B-937D-4B5D-8CD0-5C112B28F5B2}.Release|x86.ActiveCfg = Release|x86
+		{9B45847B-937D-4B5D-8CD0-5C112B28F5B2}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
